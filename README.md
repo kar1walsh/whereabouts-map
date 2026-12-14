@@ -1,0 +1,1 @@
+# whereabouts-mapOffline-world-map-for-the-Whereabouts-KOReader-plugin
